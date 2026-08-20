@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- LaunchAgent template. The installer replaces __JS__ / __FETCH__ / __HOME__
+     with absolute paths (launchd does NOT expand ~ or $HOME). -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.ccusage.menubar</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/osascript</string>
+    <string>-l</string>
+    <string>JavaScript</string>
+    <string>__JS__</string>
+    <string>__FETCH__</string>
+  </array>
+
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>__HOME__/.cache/ccusage/menubar.log</string>
+  <key>StandardErrorPath</key>
+  <string>__HOME__/.cache/ccusage/menubar.log</string>
+</dict>
+</plist>
